@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script>document.documentElement.classList.add('js')</script>
-<title>Avinash Singh · AI video creator</title>
-<meta name="description" content="Portfolio of Avinash Singh, independent AI video creator: creator-style ads, product films, history documentaries and short dramas, made with AI that doesn’t look AI.">
+<title>Avinash Singh · AI video, start to finish</title>
+<meta name="description" content="Avinash Singh takes a video from idea to finished film with AI: scripts, consistent AI visuals, voice, edit, thumbnails and YouTube growth. Ads, documentaries and short dramas.">
 <link rel="canonical" href="https://heyavi219-svg.github.io/">
 <meta name="theme-color" content="#0A0A0B">
 
@@ -90,6 +90,99 @@
 .about__facts b{font-weight:500}
 .about__text p:not(.eyebrow){color:var(--mute);font-size:clamp(16px,1.3vw,19px);max-width:62ch}
 @media(max-width:900px){.about__card{position:static}}
+
+/* ===== all-rounder redesign ===== */
+.ar-hero{position:relative;padding:clamp(140px,16vw,200px) 0 clamp(50px,7vw,90px);overflow:hidden}
+.ar-hero .wrap{position:relative}
+.ar-hero__title{font-family:var(--display,var(--sans));font-weight:800;letter-spacing:-.05em;line-height:.95;font-size:clamp(52px,9vw,140px);max-width:12ch;margin:18px 0 0}
+.ar-hero__title em{font-weight:400;letter-spacing:-.01em;color:var(--accent)}
+.ar-hero__row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end;margin-top:clamp(26px,4vw,44px)}
+.ar-hero__sub{color:var(--mute);font-size:clamp(17px,1.35vw,20px);max-width:52ch;margin:0}
+.ar-hero__cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:900px){.ar-hero__row{grid-template-columns:minmax(0,1fr)}.ar-hero__cta{justify-content:flex-start}}
+.strip{margin-top:clamp(40px,6vw,72px);overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.strip__track{display:flex;gap:14px;width:max-content;animation:strip 60s linear infinite}
+.strip:hover .strip__track{animation-play-state:paused}
+@keyframes strip{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.strip__track{animation:none}}
+.reel-t{position:relative;height:clamp(220px,26vw,340px);border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line2);flex:none}
+.reel-t--v{aspect-ratio:9/16}.reel-t--h{aspect-ratio:16/9}
+.reel-t video,.reel-t img{width:100%;height:100%;object-fit:cover;display:block}
+.reel-t span{position:absolute;left:10px;bottom:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 9px;backdrop-filter:blur(6px)}
+.ar-hero .me-stats{margin-top:clamp(36px,5vw,60px)}
+.skills,.cases,.work{padding:clamp(90px,11vw,150px) 0}
+.sec-head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.sec-head .h2{margin-bottom:0}
+.sec-note{color:var(--mute);font-size:clamp(16px,1.25vw,19px);max-width:48ch;margin:0}
+@media(max-width:900px){.sec-head{grid-template-columns:minmax(0,1fr);align-items:start}}
+.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.sk{border:1px solid var(--line);border-radius:24px;background:var(--bg2);overflow:hidden;display:flex;flex-direction:column}
+.sk--big{grid-row:span 2}
+.sk__txt{padding:22px 24px 26px}
+.sk__n{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.1em}
+.sk h3{font-family:var(--display,var(--sans));font-size:clamp(21px,1.8vw,25px);letter-spacing:-.03em;margin:8px 0 8px;line-height:1.1}
+.sk p{color:var(--mute);margin:0;font-size:15px}
+.sk .sk__proof{margin-top:12px;color:var(--ink);font-size:14px}
+.sk__media{background:#000;aspect-ratio:4/5;overflow:hidden}
+.sk--big .sk__media{flex:1;aspect-ratio:auto;min-height:340px}
+.sk__media video,.sk__media img{width:100%;height:100%;object-fit:cover;display:block}
+.sk__media--short{aspect-ratio:16/10}.sk__media--short img{object-position:50% 62%}
+.sk__grid4{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#000}
+.sk__grid4 img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.sk__quote{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2vw,28px);line-height:1.2;padding:28px 24px 0;color:var(--ink);min-height:150px}
+.sk__wave{height:150px;display:flex;align-items:center;gap:5px;padding:0 24px}
+.sk__wave i{flex:1;background:var(--grad,var(--accent));border-radius:99px;min-height:6px;animation:wv 1.6s ease-in-out infinite alternate}
+.sk__wave i:nth-child(3n){animation-delay:.3s}.sk__wave i:nth-child(4n){animation-delay:.6s}.sk__wave i:nth-child(5n){animation-delay:.9s}
+@keyframes wv{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.sk__pipe{margin:0;padding:24px;font-family:var(--mono);font-size:12.5px;line-height:1.9;color:var(--mute);white-space:pre-wrap;background:rgba(0,0,0,.25);border-bottom:1px solid var(--line)}
+.sk__pipe b{color:var(--accent);font-weight:500}
+.sk__big{font-family:var(--display,var(--sans));font-weight:800;font-size:clamp(56px,6vw,88px);letter-spacing:-.05em;line-height:1;padding:30px 24px 0;background:var(--grad,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sk--num{grid-column:span 2}.sk--num .sk__big{padding-top:36px}
+@media(max-width:620px){.sk--num{grid-column:auto}}
+@media(max-width:1000px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.sk--big{grid-row:auto;grid-column:1/-1}.sk--big .sk__media{min-height:0;aspect-ratio:16/9}}
+@media(max-width:620px){.bento{grid-template-columns:minmax(0,1fr)}}
+.cs{border:1px solid var(--line);border-radius:28px;background:var(--bg2);padding:clamp(22px,3vw,40px);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px);margin-bottom:24px}
+@media(max-width:1000px){.cs{grid-template-columns:minmax(0,1fr)}}
+.cs__head h3{font-family:var(--display,var(--sans));font-size:clamp(26px,2.6vw,36px);letter-spacing:-.035em;line-height:1.05;margin:10px 0 12px}
+.cs__head p{color:var(--mute);margin:0 0 16px}
+.cs__did{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.cs__did li{font-size:12.5px;border:1px solid var(--line2);border-radius:999px;padding:5px 11px}
+.cs__res{margin-top:18px!important;color:var(--ink)!important}.cs__res strong{font-family:var(--display,var(--sans));font-size:28px;letter-spacing:-.03em;color:var(--accent)}
+.cs__body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.42fr);gap:16px;align-items:start}
+.cs__steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cs__step{margin:0}
+.cs__step img{width:100%;aspect-ratio:9/12;object-fit:cover;border-radius:14px;border:1px solid var(--line2);display:block}
+.cs__step figcaption{font-size:13px;color:var(--mute);margin-top:8px;line-height:1.4}
+.cs__step figcaption b{display:block;color:var(--ink);font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px;font-weight:500}
+.cs__final video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;border:1px solid var(--line2);display:block}
+.cs__link{display:inline-block;margin-top:10px;font-size:13px;color:var(--mute)}
+.cs__body--yt{grid-template-columns:minmax(0,1fr)}
+.cs__body--shorts{grid-template-columns:repeat(2,minmax(0,220px));justify-content:start}
+@media(max-width:620px){.cs__body{grid-template-columns:minmax(0,1fr)}.cs__final{max-width:300px}}
+.filters{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.filters button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--mute);font-size:14px;font-weight:600}
+.filters button[aria-pressed=true]{background:var(--ink);color:#0b0b0f;border-color:var(--ink)}
+@media(max-width:900px){.filters{justify-content:flex-start}}
+.wk-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:start;grid-auto-flow:row dense}
+.wk--h{grid-column:span 2}
+@media(max-width:1000px){.wk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.wk[hidden]{display:none}
+.wk__m{position:relative;border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line2)}
+.wk--v .wk__m{aspect-ratio:9/16}.wk--h .wk__m{aspect-ratio:16/9}
+.wk__m video,.wk__img img{width:100%;height:100%;object-fit:cover;display:block}
+.wk__img{height:100%}
+.wk .yt__play{border:0;border-radius:0;height:100%;aspect-ratio:auto}
+.wk__snd{position:absolute;right:10px;top:10px;height:34px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.5);color:#fff;font-size:12px;font-weight:600}
+.wk__snd[aria-pressed=true]{background:var(--accent);color:#111;border-color:var(--accent)}
+.wk h4{font-size:15px;margin:10px 0 2px;font-weight:600}
+.wk p{color:var(--mute);margin:0;font-size:13px}
+.yt__play--s{aspect-ratio:9/16}
+.cs .yt__play{aspect-ratio:16/9}.cs .yt__play--s{aspect-ratio:9/16}
+.tools{padding:clamp(60px,8vw,110px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tools__list{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.tools__list li{font-family:var(--display,var(--sans));font-size:clamp(18px,1.8vw,26px);letter-spacing:-.02em;border:1px solid var(--line2);border-radius:999px;padding:10px 20px}
+.tools__note{color:var(--mute);margin:20px 0 0}
+
 </style>
 </head>
 <body>
@@ -114,9 +207,9 @@
       <span class="brand__dot"></span>Avinash Singh<span class="brand__tag">AI video creator</span>
     </a>
     <nav class="nav__links" aria-label="Main">
-      <a href="#ads">Ads</a>
-      <a href="#process">Process</a>
-      <a href="#stories">Stories</a>
+      <a href="#skills">Skills</a>
+      <a href="#cases">Case studies</a>
+      <a href="#work">Work</a>
       <a href="#about">About</a>
     </nav>
     <a class="btn btn--sm btn--accent magnetic" href="mailto:heyavi219@gmail.com?subject=Your%20AI%20video%20work">
@@ -128,213 +221,156 @@
 
 <main id="top">
 
-<!-- ME HERO -->
-<section class="me-hero">
+<section class="ar-hero">
   <div class="hero__glow" aria-hidden="true"></div>
   <div class="wrap">
     <p class="eyebrow"><span class="pulse"></span>Avinash Singh · Independent AI video creator</p>
-    <h1 class="me-hero__title" data-split>AI video that <em class="serif">doesn’t</em> look AI.</h1>
-    <div class="me-hero__row">
-      <p class="me-hero__sub" data-reveal>I’m Avinash. I write, generate and edit complete videos with AI: creator-style ads, product films, history documentaries and short dramas. Same faces from shot to shot, products that hold their shape, and every frame checked by hand.</p>
-      <div class="me-hero__cta" data-reveal>
-        <a class="btn btn--accent btn--lg magnetic" href="#ads" data-cursor="Watch">See the ads <span class="arrow">↓</span></a>
+    <h1 class="ar-hero__title" data-split>One person. The <em class="serif">whole</em> video.</h1>
+    <div class="ar-hero__row">
+      <p class="ar-hero__sub" data-reveal>I take a video from idea to finished film with AI: script, visuals, voice, edit, thumbnail and launch. Ads, documentaries and short dramas that don’t look AI-made.</p>
+      <div class="ar-hero__cta" data-reveal>
+        <a class="btn btn--accent btn--lg magnetic" href="#cases" data-cursor="Watch">See case studies <span class="arrow">↓</span></a>
         <a class="btn btn--ghost btn--lg magnetic" href="mailto:heyavi219@gmail.com?subject=Your%20AI%20video%20work">Email me</a>
       </div>
     </div>
-    <ul class="me-stats" data-reveal><li><strong>140M+</strong><span>views on my AI-made YouTube Shorts</span></li><li><strong>3 months</strong><span>from zero to a monetised channel</span></li><li><strong>120K+</strong><span>views each on two of my history films</span></li><li><strong>15 min</strong><span>long-form films, start to finish</span></li></ul>
   </div>
+  <div class="strip" aria-label="Samples of my work"><div class="strip__track"><div class="reel-t reel-t--v"><video src="videos/hero-amberline.mp4" poster="videos/hero-amberline.jpg" muted loop playsinline autoplay preload="metadata"></video><span>Creator ad</span></div><div class="reel-t reel-t--h"><img src="https://i.ytimg.com/vi/v50_N6STjoA/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/v50_N6STjoA/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span>Documentary · 124K views</span></div><div class="reel-t reel-t--v"><video src="videos/hero-lullwell.mp4" poster="videos/hero-lullwell.jpg" muted loop playsinline autoplay preload="metadata"></video><span>Creator ad</span></div><div class="reel-t reel-t--v"><img src="https://i.ytimg.com/vi/E3VongFZXOU/hqdefault.jpg" alt="" loading="lazy"><span>Short drama</span></div><div class="reel-t reel-t--h"><img src="https://i.ytimg.com/vi/ODiM7f2aAnc/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/ODiM7f2aAnc/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span>Documentary · 119K views</span></div><div class="reel-t reel-t--v"><video src="videos/hero-marlow.mp4" poster="videos/hero-marlow.jpg" muted loop playsinline autoplay preload="metadata"></video><span>Creator ad</span></div><div class="reel-t reel-t--h"><img src="https://i.ytimg.com/vi/gV4AU1lxYlw/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/gV4AU1lxYlw/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span>Thumbnail design</span></div><div class="reel-t reel-t--v"><video src="videos/serum.mp4" muted loop playsinline autoplay preload="metadata"></video><span>Product film</span></div><div class="reel-t reel-t--h"><img src="https://i.ytimg.com/vi/K3wOm95xqpw/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/K3wOm95xqpw/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span>Documentary</span></div><div class="reel-t reel-t--v"><video aria-hidden="true" src="videos/hero-amberline.mp4" poster="videos/hero-amberline.jpg" muted loop playsinline autoplay preload="metadata"></video><span>Creator ad</span></div><div class="reel-t reel-t--h"><img src="https://i.ytimg.com/vi/v50_N6STjoA/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/v50_N6STjoA/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span>Documentary · 124K views</span></div><div class="reel-t reel-t--v"><video aria-hidden="true" src="videos/hero-lullwell.mp4" poster="videos/hero-lullwell.jpg" muted loop playsinline autoplay preload="metadata"></video><span>Creator ad</span></div><div class="reel-t reel-t--v"><img src="https://i.ytimg.com/vi/E3VongFZXOU/hqdefault.jpg" alt="" loading="lazy"><span>Short drama</span></div><div class="reel-t reel-t--h"><img src="https://i.ytimg.com/vi/ODiM7f2aAnc/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/ODiM7f2aAnc/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span>Documentary · 119K views</span></div><div class="reel-t reel-t--v"><video aria-hidden="true" src="videos/hero-marlow.mp4" poster="videos/hero-marlow.jpg" muted loop playsinline autoplay preload="metadata"></video><span>Creator ad</span></div><div class="reel-t reel-t--h"><img src="https://i.ytimg.com/vi/gV4AU1lxYlw/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/gV4AU1lxYlw/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span>Thumbnail design</span></div><div class="reel-t reel-t--v"><video aria-hidden="true" src="videos/serum.mp4" muted loop playsinline autoplay preload="metadata"></video><span>Product film</span></div><div class="reel-t reel-t--h"><img src="https://i.ytimg.com/vi/K3wOm95xqpw/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/K3wOm95xqpw/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span>Documentary</span></div></div></div>
+  <div class="wrap"><ul class="me-stats" data-reveal><li><strong>140M+</strong><span>views on my AI-made YouTube Shorts</span></li><li><strong>3 months</strong><span>from zero to a monetised channel</span></li><li><strong>124K</strong><span>views on one 16-minute history documentary</span></li><li><strong>7</strong><span>skills, one person, start to finish</span></li></ul></div>
 </section>
 
-<!-- MY ADS -->
-<section class="ugc" id="ads">
+<section class="skills" id="skills">
   <div class="wrap">
-    <div class="ugc__head">
-      <div>
-        <p class="eyebrow">01 · Creator-style ads</p>
-        <h2 class="h2" data-split>Real-talk ads, <em class="serif">zero</em> creators.</h2>
-      </div>
-      <div data-reveal>
-        <p class="ugc__note">Concept ads I made start to finish with AI: script, presenter, product, voice, captions and edit. Each one has three opening hooks to test, the way performance teams run UGC.</p>
-        <ul class="ugc__pills"><li>3 hooks per ad</li><li>Captions burned in</li><li>9:16 for Reels, TikTok, Shorts</li><li>Same face across every shot</li></ul>
-        <p class="ugc__swipe">Swipe for more →</p>
-      </div>
+    <div class="sec-head">
+      <div><p class="eyebrow">01 · What I do</p><h2 class="h2" data-split>Seven skills. <em class="serif">One</em> pair of hands.</h2></div>
+      <p class="sec-note" data-reveal>Most AI video needs a writer, an image artist, a video generalist, a voice person, an editor and a YouTube strategist. I do all of it, so ideas don’t get lost between people.</p>
     </div>
-    <div class="ugc__grid">
-      <article class="uad" data-k="amberline" data-reveal>
-        <div class="uad__phone">
-          <span class="uad__brand">Amberline</span>
-          <video data-src="videos/amberline-a.mp4" poster="videos/amberline-a.jpg" muted loop playsinline preload="none" aria-label="Amberline concept ad"></video>
-          <button class="uad__snd" type="button" aria-pressed="false" aria-label="Sound for the Amberline ad"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4V9Zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4Zm-2.5-8.8v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6Z"/></svg><i>Sound</i></button>
-          <div class="uad__bar"><span></span></div>
-        </div>
-        <div class="uad__tabs" role="group" aria-label="Opening hooks for Amberline"><button type="button" data-h="a" data-line="“Lotion at 8, tight by noon, reapplying…”" aria-pressed="true">Hook A<span>Problem stack</span></button><button type="button" data-h="b" data-line="“Flip your body lotion over and count the ingredients.”" aria-pressed="false">Hook B<span>Flip your lotion</span></button><button type="button" data-h="c" data-line="“Grass-fed tallow, organic jojoba, real vanilla, vitamin E.”" aria-pressed="false">Hook C<span>Ingredients first</span></button></div>
-        <p class="uad__hook" aria-live="polite">“Lotion at 8, tight by noon, reapplying…”</p>
-        <div class="uad__meta">
-          <span class="mono">01 / Skincare</span>
-          <h3>The five-ingredient body butter</h3>
-          <p>Problem-stack hook, then the jar, the ingredient list and the melt on skin.</p>
-          <div class="uad__facts"><span>Talking head + B-roll</span><span>25–32s</span><span>3 hooks</span></div>
-          <p class="uad__spec">Amberline is an invented brand. Concept ad made entirely with AI.</p>
-        </div>
-      </article>
-      <article class="uad" data-k="lullwell" data-reveal>
-        <div class="uad__phone">
-          <span class="uad__brand">Lullwell</span>
-          <video data-src="videos/lullwell-a.mp4" poster="videos/lullwell-a.jpg" muted loop playsinline preload="none" aria-label="Lullwell concept ad"></video>
-          <button class="uad__snd" type="button" aria-pressed="false" aria-label="Sound for the Lullwell ad"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4V9Zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4Zm-2.5-8.8v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6Z"/></svg><i>Sound</i></button>
-          <div class="uad__bar"><span></span></div>
-        </div>
-        <div class="uad__tabs" role="group" aria-label="Opening hooks for Lullwell"><button type="button" data-h="a" data-line="“If you’re up at 2:47 replaying something you said in 2019… hi.”" aria-pressed="true">Hook A<span>2:47 club</span></button><button type="button" data-h="b" data-line="“Here’s what’s actually inside the sleep gummy with zero melatonin.”" aria-pressed="false">Hook B<span>Zero melatonin</span></button><button type="button" data-h="c" data-line="“My brain at 11 p.m.: let’s review every email you sent today.”" aria-pressed="false">Hook C<span>Brain at 11 p.m.</span></button></div>
-        <p class="uad__hook" aria-live="polite">“If you’re up at 2:47 replaying something you said in 2019… hi.”</p>
-        <div class="uad__meta">
-          <span class="mono">02 / Wellness</span>
-          <h3>The 2:47 a.m. club</h3>
-          <p>A relatable late-night moment, the pouch, the gummy and a calm morning payoff.</p>
-          <div class="uad__facts"><span>Relatable-moment ad</span><span>31–32s</span><span>3 hooks</span></div>
-          <p class="uad__spec">Lullwell is an invented brand. Concept ad made entirely with AI.</p>
-        </div>
-      </article>
-      <article class="uad" data-k="marlow" data-reveal>
-        <div class="uad__phone">
-          <span class="uad__brand">Marlow &amp; Pip</span>
-          <video data-src="videos/marlow-a.mp4" poster="videos/marlow-a.jpg" muted loop playsinline preload="none" aria-label="Marlow &amp; Pip concept ad"></video>
-          <button class="uad__snd" type="button" aria-pressed="false" aria-label="Sound for the Marlow &amp; Pip ad"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4V9Zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4Zm-2.5-8.8v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6Z"/></svg><i>Sound</i></button>
-          <div class="uad__bar"><span></span></div>
-        </div>
-        <div class="uad__tabs" role="group" aria-label="Opening hooks for Marlow &amp; Pip"><button type="button" data-h="a" data-line="“Sniff. Walk away. Come back. Walk away again.”" aria-pressed="true">Hook A<span>Sniff, walk away</span></button><button type="button" data-h="b" data-line="“If your dog eats like a tiny food critic… watch this.”" aria-pressed="false">Hook B<span>Food critic</span></button><button type="button" data-h="c" data-line="“One scoop on top. That’s the whole routine.”" aria-pressed="false">Hook C<span>One scoop</span></button></div>
-        <p class="uad__hook" aria-live="polite">“Sniff. Walk away. Come back. Walk away again.”</p>
-        <div class="uad__meta">
-          <span class="mono">03 / Pet care</span>
-          <h3>The fussy-eater fix</h3>
-          <p>A dog that walks away from dinner, one scoop on top, and a happy bowl.</p>
-          <div class="uad__facts"><span>Pet POV + creator</span><span>20–23s</span><span>3 hooks</span></div>
-          <p class="uad__spec">Marlow &amp; Pip is an invented brand. Concept ad made entirely with AI.</p>
-        </div>
-      </article>
-    </div>
-    <div class="ugc__foot" data-reveal>
-      <p>Tap a hook to switch. Tap Sound to hear it. The brands are invented for these samples.</p>
-      <a class="btn btn--accent magnetic" href="mailto:heyavi219@gmail.com?subject=Your%20AI%20video%20work">Talk about a project <span class="arrow">→</span></a>
+    <div class="bento">
+  <article class="sk sk--big" data-reveal>
+    <div class="sk__media"><video data-src="videos/hero-lullwell.mp4" poster="videos/hero-lullwell.jpg" muted loop playsinline preload="none"></video></div>
+    <div class="sk__txt"><span class="sk__n">01</span><h3>AI video generation</h3><p>Realistic people, products and places, with the same face and the same label in every shot. Lip-synced speech at natural pace.</p><p class="sk__proof">Proof: 3 concept ads, 9 cuts, no visible AI glitches.</p></div>
+  </article>
+  <article class="sk sk--thumbs" data-reveal>
+    <div class="sk__grid4"><img src="https://i.ytimg.com/vi/v50_N6STjoA/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/v50_N6STjoA/hqdefault.jpg" alt="" loading="lazy" decoding="async"><img src="https://i.ytimg.com/vi/ODiM7f2aAnc/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/ODiM7f2aAnc/hqdefault.jpg" alt="" loading="lazy" decoding="async"><img src="https://i.ytimg.com/vi/K3wOm95xqpw/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/K3wOm95xqpw/hqdefault.jpg" alt="" loading="lazy" decoding="async"><img src="https://i.ytimg.com/vi/1hRZY_1GTaY/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/1hRZY_1GTaY/hqdefault.jpg" alt="" loading="lazy" decoding="async"></div>
+    <div class="sk__txt"><span class="sk__n">02</span><h3>Images and thumbnails</h3><p>Cinematic stills, character sheets and click-worthy thumbnails, A/B tested on YouTube.</p></div>
+  </article>
+  <article class="sk" data-reveal>
+    <div class="sk__quote">“If you’re up at 2:47 replaying something you said in 2019… hi.”</div>
+    <div class="sk__txt"><span class="sk__n">03</span><h3>Scripts and storytelling</h3><p>Hindi and English. From 2-second hooks to 18-minute documentaries, researched and written to hold attention.</p></div>
+  </article>
+  <article class="sk" data-reveal>
+    <div class="sk__wave" aria-hidden="true"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:90%"></i><i style="height:50%"></i><i style="height:25%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:40%"></i><i style="height:75%"></i><i style="height:55%"></i><i style="height:30%"></i><i style="height:60%"></i><i style="height:45%"></i><i style="height:20%"></i><i style="height:50%"></i><i style="height:80%"></i><i style="height:35%"></i><i style="height:65%"></i></div>
+    <div class="sk__txt"><span class="sk__n">04</span><h3>Voice and sound</h3><p>Designed AI narrator voices, natural presenter delivery, music that dips under speech, loudness set for every platform.</p></div>
+  </article>
+  <article class="sk" data-reveal>
+    <div class="sk__media sk__media--short"><img src="videos/amberline-c.jpg" alt="" loading="lazy"></div>
+    <div class="sk__txt"><span class="sk__n">05</span><h3>Editing and captions</h3><p>Fast cuts, J-cuts and captions timed to each spoken word, plus cutaways that hide any shot that isn’t perfect.</p></div>
+  </article>
+  <article class="sk sk--code" data-reveal>
+    <pre class="sk__pipe" aria-label="Pipeline"><b>idea</b> → script → reference images
+→ generated shots → <b>frame check</b>
+→ word-timed captions → voice + music mix
+→ <b>-14 LUFS</b> master → 9:16 · 1:1 · 16:9</pre>
+    <div class="sk__txt"><span class="sk__n">06</span><h3>Automation</h3><p>My own image-generation setup on Google Cloud, a Python and ffmpeg edit pipeline, and a YouTube research script that finds breakout topics.</p></div>
+  </article>
+  <article class="sk sk--num" data-reveal>
+    <div class="sk__big">140M+</div>
+    <div class="sk__txt"><span class="sk__n">07</span><h3>YouTube growth</h3><p>Shorts that crossed 140 million views, a channel monetised in 3 months, thumbnail A/B tests and series playlists built for search.</p></div>
+  </article>
     </div>
   </div>
 </section>
 
-<!-- HOW I WORK -->
-<section class="process" id="process">
+<section class="cases" id="cases">
   <div class="wrap">
-    <p class="eyebrow">02 · How I work</p>
-    <h2 class="h2" data-split>Made with AI. <em class="serif">Checked</em> by hand.</h2>
-    <ol class="steps steps--4">
-      <li class="step" data-reveal><span class="step__n">01</span><h3>Hook first</h3><p>I start with what stops the scroll: three opening hooks written for the viewer, before any visual is made.</p></li>
-      <li class="step" data-reveal><span class="step__n">02</span><h3>One face, one product</h3><p>I lock the presenter and the product as reference images so they stay identical in every shot.</p></li>
-      <li class="step" data-reveal><span class="step__n">03</span><h3>Shot by shot</h3><p>Each shot is generated, then checked frame by frame. Warped hands, melting labels and jumps get cut or remade.</p></li>
-      <li class="step" data-reveal><span class="step__n">04</span><h3>Cut like a real ad</h3><p>Voice, captions, music and pacing, edited for sound-off viewing and exported for every placement.</p></li>
-    </ol>
+    <div class="sec-head">
+      <div><p class="eyebrow">02 · Case studies</p><h2 class="h2" data-split>How the work <em class="serif">actually</em> gets made.</h2></div>
+      <p class="sec-note" data-reveal>Three projects, three formats. Each one shows what I did, step by step.</p>
+    </div>
+    
+    <article class="cs" data-reveal>
+      <div class="cs__head">
+        <span class="mono">Case study 01 · Creator-style ad</span>
+        <h3>Amberline: a full UGC ad, no creator</h3>
+        <p>A concept ad for an invented skincare brand. I wrote the script and three opening hooks, designed the product and presenter, generated every shot, caught the AI errors and cut the final ad.</p>
+        <ul class="cs__did"><li>Script + 3 hooks</li><li>Product and character design</li><li>Shot generation</li><li>Frame-by-frame QC</li><li>Captions, voice, music</li></ul>
+      </div>
+      <div class="cs__body">
+        <div class="cs__steps"><figure class="cs__step"><img src="case/ref.jpg" alt="I designed the product and presenter as reference images." loading="lazy"><figcaption><b>1 · Reference</b>I designed the product and presenter as reference images.</figcaption></figure><figure class="cs__step"><img src="case/shot.jpg" alt="Every shot generated from those references, so nothing drifts." loading="lazy"><figcaption><b>2 · Generation</b>Every shot generated from those references, so nothing drifts.</figcaption></figure><figure class="cs__step"><img src="case/glitch.jpg" alt="Vitamin capsules appear out of nowhere. I cut before they show." loading="lazy"><figcaption><b>3 · Caught</b>Vitamin capsules appear out of nowhere. I cut before they show.</figcaption></figure><figure class="cs__step"><img src="case/final.jpg" alt="Captions, voice, music, end card. Three hooks to test." loading="lazy"><figcaption><b>4 · Final</b>Captions, voice, music, end card. Three hooks to test.</figcaption></figure></div>
+        <div class="cs__final">
+          <video src="videos/amberline-a.mp4" poster="videos/amberline-a.jpg" controls playsinline preload="none"></video>
+          <a class="cs__link" href="videos/amberline-a.mp4" target="_blank" rel="noopener">Open the video in a new tab ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="cs" data-reveal>
+      <div class="cs__head">
+        <span class="mono">Case study 02 · Long-form documentary</span>
+        <h3>Itihaasnama: Delhi, 1739</h3>
+        <p>A 16-minute Hindi documentary on Nadir Shah’s sack of Delhi and the loot of the Peacock Throne. I researched it, wrote it in everyday Hindi, directed every visual, chose the narrator voice, edited it and designed the thumbnail.</p>
+        <ul class="cs__did"><li>Research</li><li>Script</li><li>AI visuals</li><li>Voice</li><li>Edit</li><li>Thumbnail</li></ul>
+        <p class="cs__res"><strong>124K views</strong> on a new channel</p>
+      </div>
+      <div class="cs__body cs__body--yt">
+        <button class="yt__play" type="button" data-yt="v50_N6STjoA" aria-label="Play: Delhi, 1739 documentary"><img src="https://i.ytimg.com/vi/v50_N6STjoA/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/v50_N6STjoA/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+      </div>
+    </article>
+
+    <article class="cs" data-reveal>
+      <div class="cs__head">
+        <span class="mono">Case study 03 · Vertical drama series</span>
+        <h3>Red Thread Nights: same two leads, every episode</h3>
+        <p>A dark-romance short-drama series made for Shorts. The hard part is keeping the same two faces, costumes and mood across episodes, so it plays like a real series.</p>
+        <ul class="cs__did"><li>Story</li><li>Character consistency</li><li>Vertical framing</li><li>Edit</li></ul>
+      </div>
+      <div class="cs__body cs__body--shorts">
+        <button class="yt__play yt__play--s" type="button" data-yt="E3VongFZXOU" aria-label="Play: Episode 1"><img src="https://i.ytimg.com/vi/E3VongFZXOU/hqdefault.jpg" alt="" loading="lazy"><span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <button class="yt__play yt__play--s" type="button" data-yt="ApjISaxrlFs" aria-label="Play: Episode 2"><img src="https://i.ytimg.com/vi/ApjISaxrlFs/hqdefault.jpg" alt="" loading="lazy"><span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+      </div>
+    </article>
   </div>
 </section>
 
-<!-- STORIES -->
-<section class="stories" id="stories">
+<section class="work" id="work">
   <div class="wrap">
-    <div class="films__head">
-      <div>
-        <p class="eyebrow">03 · Documentaries and series</p>
-        <h2 class="h2" data-split>I tell <em class="serif">stories</em> too.</h2>
-      </div>
-      <p class="films__note" data-reveal>Long-form work shows what my AI visuals hold up to: 15-minute films, recurring characters and real audiences.</p>
+    <div class="sec-head">
+      <div><p class="eyebrow">03 · More work</p><h2 class="h2" data-split>Ads, films, <em class="serif">series</em>, design.</h2></div>
+      <div class="filters" role="group" aria-label="Filter work"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="ads" aria-pressed="false">Ads</button><button type="button" data-f="docs" aria-pressed="false">Documentaries</button><button type="button" data-f="drama" aria-pressed="false">Short drama</button><button type="button" data-f="design" aria-pressed="false">Thumbnails</button><button type="button" data-f="product" aria-pressed="false">Product films</button></div>
     </div>
-
-    <div class="chan" data-reveal>
-      <div class="chan__head">
-        <div>
-          <h3>Itihaasnama <span class="hi">इतिहासनामा</span></h3>
-          <p>My Hindi channel on Indian history, told the way it actually happened. I research, script, direct the visuals and edit every film.</p>
-        </div>
-        <a class="chan__link" href="https://www.youtube.com/@ItihaasnamaOfficial" target="_blank" rel="noopener">Open channel ↗</a>
-      </div>
-      <div class="yt-grid">
-        <article class="yt" data-reveal>
-          <button class="yt__play" type="button" data-yt="v50_N6STjoA" data-short="0" aria-label="Play: दिल्ली का सबसे काला दिन: नादिर शाह की दिल्ली">
-            <img src="https://i.ytimg.com/vi/v50_N6STjoA/hqdefault.jpg" alt="" loading="lazy" decoding="async">
-            <span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="yt__views">124K views</span>
-          </button>
-          <h4>दिल्ली का सबसे काला दिन: नादिर शाह की दिल्ली</h4>
-          <p>Delhi, 1739. A 16-minute film on the massacre and the loot of the Peacock Throne.</p>
-        </article><article class="yt" data-reveal>
-          <button class="yt__play" type="button" data-yt="ODiM7f2aAnc" data-short="0" aria-label="Play: झाँसी का सबसे काला दिन">
-            <img src="https://i.ytimg.com/vi/ODiM7f2aAnc/hqdefault.jpg" alt="" loading="lazy" decoding="async">
-            <span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="yt__views">119K views</span>
-          </button>
-          <h4>झाँसी का सबसे काला दिन</h4>
-          <p>Rani Lakshmibai’s Jhansi after the fall. One of the channel’s biggest films.</p>
-        </article><article class="yt" data-reveal>
-          <button class="yt__play" type="button" data-yt="gV4AU1lxYlw" data-short="0" aria-label="Play: छप्पनिया अकाल 1899">
-            <img src="https://i.ytimg.com/vi/gV4AU1lxYlw/hqdefault.jpg" alt="" loading="lazy" decoding="async">
-            <span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-          </button>
-          <h4>छप्पनिया अकाल 1899</h4>
-          <p>The 1899 famine, told through a mother and daughter who stay the same face in every scene.</p>
-        </article>
-      </div>
-    </div>
-
-    <div class="chan chan--rtn" data-reveal>
-      <div class="chan__head">
-        <div>
-          <h3>Red Thread Nights</h3>
-          <p>A vertical short-drama series I produce: dark romance, one episode at a time, with the same two leads in every scene.</p>
-        </div>
-        <a class="chan__link" href="https://www.youtube.com/@RedThreadNights" target="_blank" rel="noopener">Open channel ↗</a>
-      </div>
-      <div class="yt-grid yt-grid--shorts">
-        <article class="yt yt--short" data-reveal>
-          <button class="yt__play" type="button" data-yt="E3VongFZXOU" data-short="1" aria-label="Play: A Stranger Paid My Debt at My Own Wedding">
-            <img src="https://i.ytimg.com/vi/E3VongFZXOU/hqdefault.jpg" alt="" loading="lazy" decoding="async">
-            <span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-          </button>
-          <h4>A Stranger Paid My Debt at My Own Wedding</h4>
-          <p>Episode 1</p>
-        </article><article class="yt yt--short" data-reveal>
-          <button class="yt__play" type="button" data-yt="ApjISaxrlFs" data-short="1" aria-label="Play: I Tried to Run. Then the Rain Stopped Falling">
-            <img src="https://i.ytimg.com/vi/ApjISaxrlFs/hqdefault.jpg" alt="" loading="lazy" decoding="async">
-            <span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-          </button>
-          <h4>I Tried to Run. Then the Rain Stopped Falling</h4>
-          <p>Episode 2</p>
-        </article>
-      </div>
+    <div class="wk-grid">
+<article class="wk wk--v" data-cat="ads"><div class="wk__m"><video data-src="videos/amberline-a.mp4" poster="videos/amberline-a.jpg" muted loop playsinline preload="none"></video><button class="wk__snd" type="button" aria-label="Sound for Amberline · Hook A">Sound</button></div><h4>Amberline · Hook A</h4><p>Creator ad</p></article>
+<article class="wk wk--v" data-cat="ads"><div class="wk__m"><video data-src="videos/amberline-b.mp4" poster="videos/amberline-b.jpg" muted loop playsinline preload="none"></video><button class="wk__snd" type="button" aria-label="Sound for Amberline · Hook B">Sound</button></div><h4>Amberline · Hook B</h4><p>Creator ad</p></article>
+<article class="wk wk--v" data-cat="ads"><div class="wk__m"><video data-src="videos/amberline-c.mp4" poster="videos/amberline-c.jpg" muted loop playsinline preload="none"></video><button class="wk__snd" type="button" aria-label="Sound for Amberline · Hook C">Sound</button></div><h4>Amberline · Hook C</h4><p>Creator ad</p></article>
+<article class="wk wk--v" data-cat="ads"><div class="wk__m"><video data-src="videos/lullwell-a.mp4" poster="videos/lullwell-a.jpg" muted loop playsinline preload="none"></video><button class="wk__snd" type="button" aria-label="Sound for Lullwell · Hook A">Sound</button></div><h4>Lullwell · Hook A</h4><p>Creator ad</p></article>
+<article class="wk wk--v" data-cat="ads"><div class="wk__m"><video data-src="videos/lullwell-b.mp4" poster="videos/lullwell-b.jpg" muted loop playsinline preload="none"></video><button class="wk__snd" type="button" aria-label="Sound for Lullwell · Hook B">Sound</button></div><h4>Lullwell · Hook B</h4><p>Creator ad</p></article>
+<article class="wk wk--v" data-cat="ads"><div class="wk__m"><video data-src="videos/lullwell-c.mp4" poster="videos/lullwell-c.jpg" muted loop playsinline preload="none"></video><button class="wk__snd" type="button" aria-label="Sound for Lullwell · Hook C">Sound</button></div><h4>Lullwell · Hook C</h4><p>Creator ad</p></article>
+<article class="wk wk--v" data-cat="ads"><div class="wk__m"><video data-src="videos/marlow-a.mp4" poster="videos/marlow-a.jpg" muted loop playsinline preload="none"></video><button class="wk__snd" type="button" aria-label="Sound for Marlow &amp; Pip · Hook A">Sound</button></div><h4>Marlow &amp; Pip · Hook A</h4><p>Creator ad</p></article>
+<article class="wk wk--v" data-cat="ads"><div class="wk__m"><video data-src="videos/marlow-b.mp4" poster="videos/marlow-b.jpg" muted loop playsinline preload="none"></video><button class="wk__snd" type="button" aria-label="Sound for Marlow &amp; Pip · Hook B">Sound</button></div><h4>Marlow &amp; Pip · Hook B</h4><p>Creator ad</p></article>
+<article class="wk wk--v" data-cat="ads"><div class="wk__m"><video data-src="videos/marlow-c.mp4" poster="videos/marlow-c.jpg" muted loop playsinline preload="none"></video><button class="wk__snd" type="button" aria-label="Sound for Marlow &amp; Pip · Hook C">Sound</button></div><h4>Marlow &amp; Pip · Hook C</h4><p>Creator ad</p></article>
+<article class="wk wk--h" data-cat="docs"><div class="wk__m"><button class="yt__play" type="button" data-yt="v50_N6STjoA" aria-label="Play: Delhi, 1739: Nadir Shah"><img src="https://i.ytimg.com/vi/v50_N6STjoA/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/v50_N6STjoA/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button></div><h4>Delhi, 1739: Nadir Shah</h4><p>124K views</p></article>
+<article class="wk wk--h" data-cat="docs"><div class="wk__m"><button class="yt__play" type="button" data-yt="ODiM7f2aAnc" aria-label="Play: Jhansi after the fall"><img src="https://i.ytimg.com/vi/ODiM7f2aAnc/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/ODiM7f2aAnc/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button></div><h4>Jhansi after the fall</h4><p>119K views</p></article>
+<article class="wk wk--h" data-cat="docs"><div class="wk__m"><button class="yt__play" type="button" data-yt="K3wOm95xqpw" aria-label="Play: Battle of Plassey, 1757"><img src="https://i.ytimg.com/vi/K3wOm95xqpw/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/K3wOm95xqpw/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button></div><h4>Battle of Plassey, 1757</h4><p>5.1K views</p></article>
+<article class="wk wk--h" data-cat="docs"><div class="wk__m"><button class="yt__play" type="button" data-yt="1hRZY_1GTaY" aria-label="Play: Aurangzeb’s treasure, 1695"><img src="https://i.ytimg.com/vi/1hRZY_1GTaY/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/1hRZY_1GTaY/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button></div><h4>Aurangzeb’s treasure, 1695</h4><p>3.2K views</p></article>
+<article class="wk wk--h" data-cat="docs"><div class="wk__m"><button class="yt__play" type="button" data-yt="hP4gNjqfPQ8" aria-label="Play: Timur in Delhi, 1398"><img src="https://i.ytimg.com/vi/hP4gNjqfPQ8/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/hP4gNjqfPQ8/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button></div><h4>Timur in Delhi, 1398</h4><p>3.1K views</p></article>
+<article class="wk wk--h" data-cat="docs"><div class="wk__m"><button class="yt__play" type="button" data-yt="gV4AU1lxYlw" aria-label="Play: The 1899 famine"><img src="https://i.ytimg.com/vi/gV4AU1lxYlw/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/gV4AU1lxYlw/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button></div><h4>The 1899 famine</h4><p>Same characters in every scene</p></article>
+<article class="wk wk--v" data-cat="drama"><div class="wk__m"><button class="yt__play yt__play--s" type="button" data-yt="E3VongFZXOU" aria-label="Play: Red Thread Nights · Ep 1"><img src="https://i.ytimg.com/vi/E3VongFZXOU/hqdefault.jpg" alt="" loading="lazy"><span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button></div><h4>Red Thread Nights · Ep 1</h4><p>Short drama</p></article>
+<article class="wk wk--v" data-cat="drama"><div class="wk__m"><button class="yt__play yt__play--s" type="button" data-yt="ApjISaxrlFs" aria-label="Play: Red Thread Nights · Ep 2"><img src="https://i.ytimg.com/vi/ApjISaxrlFs/hqdefault.jpg" alt="" loading="lazy"><span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button></div><h4>Red Thread Nights · Ep 2</h4><p>Short drama</p></article>
+<article class="wk wk--h" data-cat="design"><div class="wk__m"><div class="wk__img"><img src="https://i.ytimg.com/vi/cBnvjaCds_I/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/cBnvjaCds_I/hqdefault.jpg" alt="Thumbnail" loading="lazy" decoding="async"></div></div><h4>Thumbnail</h4><p>Itihaasnama</p></article>
+<article class="wk wk--h" data-cat="design"><div class="wk__m"><div class="wk__img"><img src="https://i.ytimg.com/vi/ys5rfxsGvlU/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/ys5rfxsGvlU/hqdefault.jpg" alt="Thumbnail" loading="lazy" decoding="async"></div></div><h4>Thumbnail</h4><p>Itihaasnama</p></article>
+<article class="wk wk--h" data-cat="design"><div class="wk__m"><div class="wk__img"><img src="https://i.ytimg.com/vi/jClTzJgZ8X4/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/jClTzJgZ8X4/hqdefault.jpg" alt="Thumbnail" loading="lazy" decoding="async"></div></div><h4>Thumbnail</h4><p>Itihaasnama</p></article>
+<article class="wk wk--h" data-cat="design"><div class="wk__m"><div class="wk__img"><img src="https://i.ytimg.com/vi/P1FroYUVXcU/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/P1FroYUVXcU/hqdefault.jpg" alt="Thumbnail" loading="lazy" decoding="async"></div></div><h4>Thumbnail</h4><p>Itihaasnama</p></article>
+<article class="wk wk--v" data-cat="product"><div class="wk__m"><video data-src="videos/serum.mp4" muted loop playsinline preload="none"></video><button class="wk__snd" type="button" aria-label="Sound for Serum launch">Sound</button></div><h4>Serum launch</h4><p>Earlier product film</p></article>
+<article class="wk wk--v" data-cat="product"><div class="wk__m"><video data-src="videos/necklace.mp4" muted loop playsinline preload="none"></video><button class="wk__snd" type="button" aria-label="Sound for Necklace close-up">Sound</button></div><h4>Necklace close-up</h4><p>Earlier product film</p></article>
+<article class="wk wk--v" data-cat="product"><div class="wk__m"><video data-src="videos/coffee.mp4" muted loop playsinline preload="none"></video><button class="wk__snd" type="button" aria-label="Sound for Café pour">Sound</button></div><h4>Café pour</h4><p>Earlier product film</p></article>
     </div>
   </div>
 </section>
 
-<!-- PRODUCT FILMS -->
-<section class="films films--compact" id="films">
+<section class="tools">
   <div class="wrap">
-    <div class="films__head">
-      <div>
-        <p class="eyebrow">Earlier work</p>
-        <h2 class="h2" data-split>Earlier product <em class="serif">films</em>.</h2>
-      </div>
-      <p class="films__note" data-reveal>Some of my first AI product films, each made from a few product photos. The creator-style ads above show where my work is now.</p>
-    </div>
-    <div class="films__grid">
-      <article class="film film--v" data-reveal>
-        <div class="film__media"><video data-src="videos/serum.mp4" muted loop playsinline preload="none" aria-label="The 7-day glow launch"></video></div>
-        <div class="film__meta"><span class="mono">Skincare</span><h3>The 7-day glow launch</h3><p>Problem, product, proof. A serum drop for Reels.</p></div>
-      </article>
-      <article class="film film--v" data-reveal>
-        <div class="film__media"><video data-src="videos/necklace.mp4" muted loop playsinline preload="none" aria-label="Festive sparkle close-up"></video></div>
-        <div class="film__meta"><span class="mono">Jewellery</span><h3>Festive sparkle close-up</h3><p>Slow macro light play for wedding-season ads.</p></div>
-      </article>
-      <article class="film film--v" data-reveal>
-        <div class="film__media"><video data-src="videos/coffee.mp4" muted loop playsinline preload="none" aria-label="The café pour"></video></div>
-        <div class="film__meta"><span class="mono">Food &amp; beverage</span><h3>The café pour</h3><p>An ASMR-style hook: swirl, crave, order.</p></div>
-      </article>
-      <article class="film film--w" data-reveal>
-        <div class="film__media"><video data-src="videos/bag-video-vertical.mp4" muted loop playsinline preload="none" aria-label="Street-style lookbook"></video></div>
-        <div class="film__meta"><span class="mono">Fashion</span><h3>Street-style lookbook</h3><p>Model and location with no shoot. 16:9 for YouTube and web.</p></div>
-      </article>
-    </div>
+    <p class="eyebrow">04 · Toolkit</p>
+    <ul class="tools__list" data-reveal><li>Google Flow</li><li>Veo</li><li>Omni</li><li>Nano Banana Pro</li><li>ElevenLabs</li><li>Google AI Studio</li><li>Vertex AI</li><li>Python</li><li>ffmpeg</li><li>Whisper</li><li>YouTube Studio</li><li>YouTube Data API</li></ul>
+    <p class="tools__note">I pick the model per shot. Tools change every month; the craft and the quality bar don’t.</p>
   </div>
 </section>
 
@@ -348,7 +384,7 @@
       <ul class="about__facts"><li><span class="mono">Based in</span><b>India · works remotely</b></li><li><span class="mono">Makes</span><b>UGC ads, product films, documentaries, short dramas</b></li><li><span class="mono">Craft</span><b>Script, visuals, voice, captions, sound, edit</b></li><li><span class="mono">Formats</span><b>9:16, 1:1, 16:9 · captions burned in</b></li><li><span class="mono">Languages</span><b>English, Hindi</b></li></ul>
     </div>
     <div class="about__text">
-      <p class="eyebrow">04 · About</p>
+      <p class="eyebrow">05 · About</p>
       <h2 class="h2" data-split>Self-taught, <em class="serif">detail-obsessed</em>.</h2>
       <p data-reveal>I’m Avinash Singh, an independent AI video creator from India with a B.Tech in computer science.</p>
       <p data-reveal>I started making AI videos on YouTube with no experience. My Shorts crossed 140 million views and the channel was monetised in three months. Since then I’ve built a full production process for realistic AI video: consistent characters, believable products, natural voices, captions, sound and clean edits.</p>
@@ -373,8 +409,8 @@
 <footer class="foot">
   <div class="wrap foot__in">
     <a href="#top" class="brand"><span class="brand__dot"></span>Avinash Singh<span class="brand__tag">AI video creator</span></a>
-    <p>Independent AI video creator. Ads, product films, documentaries and short dramas.</p>
-    <nav aria-label="Footer"><a href="#ads">Ads</a><a href="#stories">Stories</a><a href="#about">About</a><a href="mailto:heyavi219@gmail.com?subject=Your%20AI%20video%20work">Email</a><a href="https://www.youtube.com/@ItihaasnamaOfficial" target="_blank" rel="noopener">YouTube</a></nav>
+    <p>Independent AI video creator. Idea to finished film: ads, documentaries, short dramas.</p>
+    <nav aria-label="Footer"><a href="#skills">Skills</a><a href="#cases">Case studies</a><a href="#work">Work</a><a href="#about">About</a><a href="mailto:heyavi219@gmail.com?subject=Your%20AI%20video%20work">Email</a><a href="https://www.youtube.com/@ItihaasnamaOfficial" target="_blank" rel="noopener">YouTube</a></nav>
     <p class="foot__c">© <span id="yr">2026</span> Avinash Singh</p>
   </div>
 </footer>
@@ -385,6 +421,6 @@
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script src="main.js"></script>
 <script src="ugc.js"></script>
-<script src="stories.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
